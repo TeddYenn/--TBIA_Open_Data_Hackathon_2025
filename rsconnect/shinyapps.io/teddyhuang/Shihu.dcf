@@ -1,0 +1,12 @@
+name: Shihu
+title: Shihu
+username: teddyhuang
+account: teddyhuang
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15235235
+bundleId: 10800768
+url: https://teddyhuang.shinyapps.io/Shihu/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
